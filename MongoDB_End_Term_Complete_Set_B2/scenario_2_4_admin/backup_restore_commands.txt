@@ -1,0 +1,27 @@
+Scenario 2.4 – Backup and Recovery (MongoDB Database Tools)
+
+1) Make sure MongoDB is running and the target database exists.
+2) Create a logical backup of the college database:
+
+mongodump --db college --out ./mongo_backup
+
+3) Restore it to a separate database name for safe verification:
+
+mongorestore --db college_restored ./mongo_backup/college
+
+4) Verify in mongosh:
+
+mongosh
+show dbs
+use college_restored
+show collections
+db.students.find()
+
+Alternative: restore to the original database (this can overwrite/conflict with existing data;
+use only when specifically required and after confirming the backup):
+mongorestore --drop --db college ./mongo_backup/college
+
+Notes:
+- `mongodump` and `mongorestore` are separate MongoDB Database Tools, not mongosh commands.
+- If authentication is enabled, provide the appropriate credentials and authentication database.
+- Keep backups in a secure location. A backup is useful only if restoration is tested.

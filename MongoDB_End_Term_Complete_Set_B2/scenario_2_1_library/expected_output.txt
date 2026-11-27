@@ -1,0 +1,24 @@
+Scenario 2.1 – Representative expected results
+
+Step 2:
+{ name: 'Ravi', address: { city: 'Chennai', pin: '600001' } }
+{ name: 'Kumar', address: { city: 'Chennai', pin: '600028' } }
+
+Step 3:
+{ name: 'Ravi', borrowed: [ 'Python Basics', 'MongoDB Guide' ] }
+{ name: 'Sita', borrowed: [ 'MongoDB Guide' ] }
+
+Step 4:
+{ name: 'Ravi' }
+
+Step 5:
+{ name: 'Kumar' }
+
+Step 6:
+matchedCount: 1, modifiedCount: 1
+
+Step 7:
+2
+
+Drop collection:
+true

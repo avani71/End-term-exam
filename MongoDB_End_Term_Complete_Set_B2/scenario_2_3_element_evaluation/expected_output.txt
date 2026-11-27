@@ -1,0 +1,27 @@
+Scenario 2.3 – Practice output (based on the topic only)
+
+$exists email:
+Asha, Charan, Eshan
+
+$type number for age:
+Asha 24, Bharat 31, Charan 27, Diya 22, Eshan 35
+
+$gt and $lt salary between 40000 and 65000:
+Asha 45000, Bharat 52000, Charan 61000
+
+$in IT or Sales:
+Asha IT, Charan IT, Diya Sales
+
+$mod age divisible by 2:
+Asha 24, Diya 22
+
+$regex names beginning with C:
+Charan
+
+$expr salary > score × 600:
+Asha (45000 > 49200 is false), Bharat (52000 > 40800 is true),
+Charan (61000 > 54600 is true), Diya (38000 > 45000 is false),
+Eshan (72000 > 52800 is true)
+Expected matching names: Bharat, Charan, Eshan.
+
+Note: Result order follows insertion order unless a sort is requested.
